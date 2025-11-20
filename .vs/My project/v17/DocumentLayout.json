@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\assets\\vaha\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\vaha\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\dnk\\desktop\\\u0441#\\my project\\assets\\vaha\\hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\vaha\\hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\assets\\inputreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\inputreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\assets\\vaha\\ballspoolobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\vaha\\ballspoolobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InputReader.cs",
+              "DocumentMoniker": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\InputReader.cs",
+              "RelativeDocumentMoniker": "Assets\\InputReader.cs",
+              "ToolTip": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\InputReader.cs",
+              "RelativeToolTip": "Assets\\InputReader.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:35:23.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hand.cs",
+              "DocumentMoniker": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\Hand.cs",
+              "RelativeDocumentMoniker": "Assets\\vaha\\Hand.cs",
+              "ToolTip": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\Hand.cs",
+              "RelativeToolTip": "Assets\\vaha\\Hand.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:34:44.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ball.cs",
+              "DocumentMoniker": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\Ball.cs",
+              "RelativeDocumentMoniker": "Assets\\vaha\\Ball.cs",
+              "ToolTip": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\Ball.cs",
+              "RelativeToolTip": "Assets\\vaha\\Ball.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:29:38.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BallsPoolObject.cs",
+              "DocumentMoniker": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\BallsPoolObject.cs",
+              "RelativeDocumentMoniker": "Assets\\vaha\\BallsPoolObject.cs",
+              "ToolTip": "C:\\Users\\Dnk\\Desktop\\\u0421#\\My project\\Assets\\vaha\\BallsPoolObject.cs",
+              "RelativeToolTip": "Assets\\vaha\\BallsPoolObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:28:16.86Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
